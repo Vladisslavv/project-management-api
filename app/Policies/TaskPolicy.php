@@ -19,4 +19,9 @@ class TaskPolicy
     {
         return $task->createdBy()->is($user);
     }
+
+    public function assign(User $user, Task $task): bool
+    {
+        return $task->createdBy()->is($user) || $task->assignee()->is($user);
+    }
 }

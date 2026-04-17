@@ -32,6 +32,7 @@ Route::group(['middleware' => 'auth:sanctum'], function () {
     Route::post('/tasks', [TaskController::class, 'store']);
     Route::patch('/tasks/{task}', [TaskController::class, 'update'])->can('update', 'task');
     Route::delete('/tasks/{task}', [TaskController::class, 'destroy'])->can('delete', 'task');
+    Route::post('/tasks/{task}/assign', [TaskController::class, 'assign'])->can('delete', 'task');
 
-    
+
 });

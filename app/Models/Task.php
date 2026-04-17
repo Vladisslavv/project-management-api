@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-#[Fillable(['name', 'description', 'status', 'priority'])]
+#[Fillable(['name', 'description', 'status', 'priority', 'assignee_id'])]
 class Task extends Model
 {
     /** Attributes that should cast */
